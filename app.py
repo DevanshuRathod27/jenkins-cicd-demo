@@ -1,7 +1,7 @@
 from http.server import HTTPServer, BaseHTTPRequestHandler
 
 def get_message():
-    return "Hello from Jenkins CI/CD!"
+    return "Hello from Jenkins CI/CD v2!"
 
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
